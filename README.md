@@ -18,14 +18,8 @@ Production-ready, vendor-neutral OCI image registry with a web UI, image search 
 | **Source** | [https://github.com/project-zot/zot](https://github.com/project-zot/zot) |
 | **Website** | [https://zotregistry.dev/](https://zotregistry.dev/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | Official upstream zot FreeBSD binary (auto-tracks latest release). | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -114,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **zot** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install zot
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -160,6 +162,13 @@ Open `http://<server>:5000` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `5000` | TCP | Registry API and web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | Official upstream zot FreeBSD binary (auto-tracks latest release). | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
