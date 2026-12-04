@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T13:18:03Z",
+  "generated": "2026-12-04T16:37:48Z",
   "image": "zot",
   "tags": {
     "latest-aarch64": {
       "app_version": "2.1.23",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:15:18Z",
+      "generated": "2026-12-04T16:34:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2696,7 +2696,7 @@
     "pkg-aarch64": {
       "app_version": "2.1.21_3",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:15:22Z",
+      "generated": "2026-12-04T16:34:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5372,9 +5372,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "2.1.23_1",
+      "app_version": "2.1.23_2",
       "arch": "aarch64",
-      "generated": "2026-12-03T13:15:26Z",
+      "generated": "2026-12-04T16:34:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5649,7 +5649,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -5663,7 +5663,7 @@
               "APACHE20"
             ],
             "name": "zot",
-            "version": "2.1.23_1"
+            "version": "2.1.23_2"
           }
         ],
         "go": [
