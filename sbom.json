@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:06:00Z",
+  "generated": "2026-12-13T23:22:04Z",
   "image": "zot",
   "tags": {
     "latest-amd64": {
@@ -2699,9 +2699,9 @@
       }
     },
     "pkg-amd64": {
-      "app_version": "2.1.21_4",
+      "app_version": "2.1.21_5",
       "arch": "amd64",
-      "generated": "2026-12-03T10:23:21Z",
+      "generated": "2026-12-13T23:21:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2766,7 +2766,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2885,7 +2885,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2906,7 +2906,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2948,7 +2948,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2962,14 +2962,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2990,7 +2990,7 @@
               "APACHE20"
             ],
             "name": "zot",
-            "version": "2.1.21_4"
+            "version": "2.1.21_5"
           }
         ],
         "go": [
@@ -5347,7 +5347,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "zotregistry.dev/zot/v2",
@@ -5377,9 +5377,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "2.1.23_2",
+      "app_version": "2.1.23_3",
       "arch": "amd64",
-      "generated": "2026-12-01T10:41:01Z",
+      "generated": "2026-12-13T23:21:24Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5444,7 +5444,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5563,7 +5563,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5584,7 +5584,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5626,7 +5626,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -5640,14 +5640,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -5668,7 +5668,7 @@
               "APACHE20"
             ],
             "name": "zot",
-            "version": "2.1.23_2"
+            "version": "2.1.23_3"
           }
         ],
         "go": [
@@ -8055,7 +8055,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "zotregistry.dev/zot/v2",
