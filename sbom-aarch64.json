@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T05:57:41Z",
+  "generated": "2026-12-16T13:18:07Z",
   "image": "zot",
   "tags": {
     "latest-aarch64": {
       "app_version": "2.1.24",
       "arch": "aarch64",
-      "generated": "2026-12-14T05:54:51Z",
+      "generated": "2026-12-16T13:15:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2694,9 +2694,9 @@
       }
     },
     "pkg-aarch64": {
-      "app_version": "2.1.21_4",
+      "app_version": "2.1.21_5",
       "arch": "aarch64",
-      "generated": "2026-12-14T05:54:56Z",
+      "generated": "2026-12-16T13:15:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2943,7 +2943,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -2985,7 +2985,7 @@
               "APACHE20"
             ],
             "name": "zot",
-            "version": "2.1.21_4"
+            "version": "2.1.21_5"
           }
         ],
         "go": [
@@ -5342,7 +5342,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "zotregistry.dev/zot/v2",
@@ -5374,7 +5374,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.1.23_2",
       "arch": "aarch64",
-      "generated": "2026-12-14T05:55:00Z",
+      "generated": "2026-12-16T13:15:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
